@@ -6,6 +6,7 @@ add address=3.218.4.48/32 list=github-list-all
 add address=3.219.87.128/32 list=github-list-all
 add address=4.148.0.0/16 list=github-list-all
 add address=4.149.0.0/18 list=github-list-all
+add address=4.149.56.144/28 list=github-list-all
 add address=4.149.64.0/19 list=github-list-all
 add address=4.149.96.0/19 list=github-list-all
 add address=4.149.128.0/17 list=github-list-all
@@ -5417,6 +5418,7 @@ add address=132.196.0.0/17 list=github-list-all
 add address=132.196.128.0/17 list=github-list-all
 add address=132.220.0.0/16 list=github-list-all
 add address=134.33.0.0/17 list=github-list-all
+add address=134.33.86.160/28 list=github-list-all
 add address=134.33.128.0/17 list=github-list-all
 add address=134.112.42.64/28 list=github-list-all
 add address=134.112.58.144/28 list=github-list-all
